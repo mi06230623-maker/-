@@ -1,0 +1,6 @@
+{
+  "name": "Cute Cozy Tiny Farm",
+  "description": "봄, 여름, 가을, 겨울의 아름다운 계절과 귀여운 가축, 나만의 농장, 그리고 따뜻한 마을 주민들이 함께하는 힐링 농장 경영 게임입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
